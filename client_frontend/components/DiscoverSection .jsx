@@ -2,8 +2,8 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import Button from "./Button";
 import SectionHeading from "./SectionHeading";
+import { Button } from "./ui/button";
 
 export default function DiscoverSection() {
     return (
@@ -51,23 +51,7 @@ export default function DiscoverSection() {
                             />
                         {/* CTA Button */}
                         <div className="pt-4">
-                            <Button type="secondary" icon={
-                                <svg
-                                    className="w-5 h-5"
-                                    fill="none"
-                                    stroke="currentColor"
-                                    viewBox="0 0 24 24"
-                                >
-                                    <path
-                                        strokeLinecap="round"
-                                        strokeLinejoin="round"
-                                        strokeWidth={2}
-                                        d="M5 12h14M12 5l7 7-7 7"
-                                    />
-                                </svg>
-                            } onClick={() => useRouter.push('/about-us')}>
-                                Learn More
-                            </Button>
+                           <Button className={"bg-blue-500 hover:bg-blue-600 text-white py-5 px-8 rounded cursor-pointer text-[18px]"}>Learn More</Button>
                         </div>
                     </div>
 

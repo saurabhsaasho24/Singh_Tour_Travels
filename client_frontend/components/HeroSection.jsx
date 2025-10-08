@@ -4,6 +4,7 @@ import { useState, useEffect } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import BookingCard from "./BookingCard"; // make sure you have this component
+import { Button } from "@/components/ui/button";
 
 export default function HeroSection() {
   const [currentSlide, setCurrentSlide] = useState(0);
@@ -12,19 +13,16 @@ export default function HeroSection() {
     {
       image: '/home/slider/home-slider-1.webp',
       title: 'Unforgettable Thailand',
-      subtitle: 'Land of Smiles & Hidden Wonders',
       description: 'Discover Thailand beyond the ordinary. From bustling Bangkok streets to tranquil beaches and ancient temples, embark on a journey full of culture, adventure, and unforgettable memories.'
     },
     {
       image: '/home/slider/home-slider-2.webp',
       title: 'Marvelous Malaysia',
-      subtitle: 'Where Culture Meets Modernity',
       description: 'Explore Malaysia’s vibrant cities, lush rainforests, and iconic landmarks. Delight in diverse cuisines, rich traditions, and scenic landscapes that promise a journey like no other.'
     },
     {
       image: '/home/slider/home-slider-3.webp',
       title: 'Enchanting Bali',
-      subtitle: 'Island of Gods & Serenity',
       description: 'Immerse yourself in Bali’s magical blend of spirituality and natural beauty. Wander through rice terraces, pristine beaches, and sacred temples, creating moments that last a lifetime.'
     }
   ];
@@ -104,7 +102,7 @@ export default function HeroSection() {
             </p>
           </div>
 
-          <div className="flex gap-4 justify-center">
+          <div className="flex gap-4 justify-center mt-10">
             <Link
               href="/tour-packages"
               className="bg-blue-600 text-white px-8 py-3 rounded-full font-semibold hover:bg-blue-700 transition-colors"
@@ -117,6 +115,7 @@ export default function HeroSection() {
             >
               Contact Us
             </Link>
+            
           </div>
         </div>
       </div>

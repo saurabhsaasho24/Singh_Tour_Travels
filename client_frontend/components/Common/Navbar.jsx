@@ -3,8 +3,8 @@
 import { useState, useEffect } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
-import Button from './Button';
 import { useRouter } from 'next/navigation';
+import { Button } from '../ui/button';
 
 export default function Navbar() {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -23,10 +23,10 @@ export default function Navbar() {
     { name: 'Home', path: '/' },
     { name: 'About Us', path: '/about-us' },
     { name: 'Services', path: '/services' },
-    { name: 'Tour Packages', path: '/tour-packages' },
+    { name: 'Tour Packages', path: '/packages' },
     { name: 'Destinations', path: '/destinations' },
     { name: 'Blogs', path: '/blogs' },
-    { name: 'Contact Us', path: '/contact' },
+    { name: 'Contact Us', path: '/contact-us' },
   ];
 
   return (
@@ -43,7 +43,7 @@ export default function Navbar() {
               <Image
                 src="/logo.png"
                 alt="Singh Tour & Travel"
-                width={120}
+                width={200}
                 height={48}
                 className={`transition-all duration-300 ${isScrolled ? '' : ''
                   }`}
@@ -70,23 +70,7 @@ export default function Navbar() {
               </div>
 
               {/* Enquiry Button */}
-              <Button type="secondary" icon={
-                <svg
-                  className="w-5 h-5"
-                  fill="none"
-                  stroke="currentColor"
-                  viewBox="0 0 24 24"
-                >
-                  <path
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                    strokeWidth={2}
-                    d="M5 12h14M12 5l7 7-7 7"
-                  />
-                </svg>
-              } onClick={() => useRouter.push('/enquiry')}>
-                Enquiry
-              </Button>
+             <Button variant='default' size='lg' className={'cursor-pointer bg-sky-600 hover:bg-sky-700'} >Enquire Now</Button>
 
               {/* Toggler Button */}
               <button
